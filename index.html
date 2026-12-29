@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Personal Shelf</title>
+  <title>Karlee's Reads</title>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <div class="studio-glow"></div>
   <div class="stage">
     <header class="topbar">
-      <div class="shelf-heading">
-        <h1 class="shelf-title" id="shelfTitle">Reading rn</h1>
-      </div>
-      <div class="hint" id="hintText">Scroll to move shelves · Hover to magnify · Tap a book</div>
+      <div class="site-name">Karlee's Reads</div>
     </header>
 
     <main class="center-area">
+      <div class="shelf-heading">
+        <h1 class="shelf-title" id="shelfTitle"></h1>
+      </div>
       <section class="inspector" id="inspector" aria-live="polite">
         <div class="book-3d-wrap" id="bookWrap" title="Drag to rotate · Tap to open">
           <div class="book-3d" id="book3d">
@@ -53,9 +53,10 @@
     <section class="dock-zone" id="dockZone" title="Tap to restore shelf">
       <div class="shelf-scroll" id="shelfScroll"></div>
       <div class="plank"></div>
+      <div class="hint">Scroll to move shelves</div>
     </section>
   </div>
 
-  <script src="./app.js" defer></script>
+  <script type="module" src="./dist/app.js"></script>
 </body>
 </html>

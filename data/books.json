@@ -1,10 +1,10 @@
 {
   "rows": [
-    { "id": "reading", "label": "Reading rn" },
+    { "id": "reading", "label": "Currently Reading" },
     { "id": "favorites", "label": "Favorites" },
-    { "id": "life-changing", "label": "Life changing" },
-    { "id": "for-fun", "label": "For fun" },
-    { "id": "childhood", "label": "Childhood fav" }
+    { "id": "life-changing", "label": "Mind Altering" },
+    { "id": "for-fun", "label": "Fun" },
+    { "id": "childhood", "label": "Memorable" }
   ],
   "items": [
     {
@@ -12,36 +12,41 @@
       "row": "reading",
       "kind": "book",
       "format": "hardcover",
-      "title": "Piranesi",
-      "author": "Susanna Clarke",
+      "title": "Never Say Die",
+      "author": "Ke Huy Quan",
       "accent": "#d8dee6",
       "light": true,
       "w": 42,
       "h": 204,
       "depth": 40,
-      "coverUrl": "",
+      "coverUrl": "https://www.hachettebookgroup.com/wp-content/uploads/2026/05/9781538776995_6864c3.jpg?w=640",
       "backUrl": "",
-      "blurb": "A house of tides, statues, and quiet devotion.",
-      "quote": "The Beauty of the House is immeasurable; its Kindness infinite."
+      "blurb": "A memoir tracing Ke Huy Quan's childhood stardom, years away from acting, and return to the screen."
     },
-    { "id": "t1", "row": "reading", "kind": "trinket", "glyph": "🐚", "label": "Shell" },
     {
       "id": "b2",
       "row": "reading",
       "kind": "book",
-      "format": "manga",
-      "title": "Yotsuba&! Vol. 1",
-      "author": "Kiyohiko Azuma",
-      "accent": "#4e7969",
-      "w": 36,
-      "h": 178,
-      "depth": 32,
-      "coverUrl": "",
-      "backUrl": "",
-      "blurb": "Everyday wonder seen through fresh eyes.",
-      "quote": "Today is a good day just because it is today."
+      "format": "hardcover",
+      "title": "Fourth Wing",
+      "author": "Rebecca Yarros",
+      "isbn": "9781649374042",
+      "dimensionsMm": {
+        "height": 237.49,
+        "width": 165.1,
+        "depth": 40.64
+      },
+      "dimensionsSource": "https://www.betterworldbooks.com/product/detail/fourth-wing-9781649374042",
+      "accent": "#d5b77a",
+      "light": true,
+      "w": 42,
+      "h": 204,
+      "depth": 38,
+      "coverUrl": "./data/covers/fourth-wing-front.jpg",
+      "spineUrl": "./data/covers/fourth-wing-spine.jpg",
+      "backUrl": "./data/covers/fourth-wing-back.jpg",
+      "blurb": "Violet Sorrengail enters a perilous military college, where survival means earning a dragon's bond."
     },
-    { "id": "t2", "row": "favorites", "kind": "trinket", "glyph": "🕯️", "label": "Candle" },
     {
       "id": "b3",
       "row": "favorites",
@@ -53,7 +58,7 @@
       "w": 38,
       "h": 192,
       "depth": 36,
-      "coverUrl": "",
+      "coverUrl": "https://covers.openlibrary.org/b/id/11712441-L.jpg?default=false",
       "backUrl": "",
       "blurb": "Memory, desire, and architecture in dialogue.",
       "quote": "Cities, like dreams, are made of desires and fears."
@@ -69,12 +74,11 @@
       "w": 42,
       "h": 204,
       "depth": 38,
-      "coverUrl": "",
+      "coverUrl": "https://covers.openlibrary.org/b/id/14860515-L.jpg?default=false",
       "backUrl": "",
       "blurb": "Between stimulus and response there is a space.",
       "quote": "When we are no longer able to change a situation, we are challenged to change ourselves."
     },
-    { "id": "t3", "row": "for-fun", "kind": "trinket", "glyph": "🍵", "label": "Matcha cup" },
     {
       "id": "b5",
       "row": "for-fun",
@@ -86,7 +90,7 @@
       "w": 37,
       "h": 180,
       "depth": 34,
-      "coverUrl": "",
+      "coverUrl": "https://covers.openlibrary.org/b/id/15226798-L.jpg?default=false",
       "backUrl": "",
       "blurb": "Dungeon ecology meets absurdly earnest cooking.",
       "quote": "Living things eat other living things to survive."
@@ -103,7 +107,7 @@
       "w": 44,
       "h": 200,
       "depth": 42,
-      "coverUrl": "",
+      "coverUrl": "https://covers.openlibrary.org/b/id/8578165-L.jpg?default=false",
       "backUrl": "",
       "blurb": "Wordplay, expectation, and an unexpected journey.",
       "quote": "You can often make it faster if you know where you're going."
