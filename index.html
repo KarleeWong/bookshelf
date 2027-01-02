@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Karlee's Reads</title>
+  <title>Karlee's Media Consumption</title>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <div class="studio-glow"></div>
   <div class="stage">
     <header class="topbar">
-      <div class="site-name">Karlee's Reads</div>
+      <div class="site-name">Karlee's Media Consumption</div>
     </header>
 
     <main class="center-area">
@@ -18,45 +18,66 @@
         <h1 class="shelf-title" id="shelfTitle"></h1>
       </div>
       <section class="inspector" id="inspector" aria-live="polite">
-        <div class="book-3d-wrap" id="bookWrap" title="Drag to rotate · Tap to open">
-          <div class="book-3d" id="book3d">
-            <div class="face face-cover" id="faceCover">
-              <span class="kicker" id="coverRow"></span>
-              <div class="cover-meta" id="coverMeta">
-                <h2 id="coverTitle"></h2>
-                <div id="coverAuthor" class="cover-author"></div>
-              </div>
-            </div>
-            <div class="face face-back" id="faceBack"></div>
-            <div class="face face-spine" id="faceSpine"></div>
-            <div class="face face-pages" id="facePages"></div>
-            <div class="face face-edge-top" id="faceTop"></div>
-            <div class="face face-edge-bottom" id="faceBottom"></div>
-          </div>
+        <div class="book-3d-wrap" id="bookWrap" title="Drag to rotate · Tap to open details">
+          <canvas id="book3d" role="img" aria-label="Rotatable 3D media item"></canvas>
         </div>
 
-        <div class="spread" id="spread" title="Tap to close book">
+        <div class="spread" id="spread" title="Tap to close details">
           <div class="page page-left">
-            <span class="page-label">Book</span>
+            <span class="page-label" id="spreadMedia">Media</span>
             <h2 class="spread-title" id="spreadTitle"></h2>
             <div class="spread-author" id="spreadAuthor"></div>
+            <a class="spread-author" id="artworkSource" target="_blank" rel="noopener noreferrer" hidden>Artwork source</a>
+            <a class="spread-author" id="packagingSource" target="_blank" rel="noopener noreferrer" hidden>Physical edition cover gallery</a>
             <p class="spread-desc" id="spreadDesc"></p>
+            <div class="review-sources" id="reviewSources" hidden></div>
           </div>
           <div class="page page-right">
             <span class="page-label">Takeaway</span>
             <blockquote class="spread-quote" id="spreadQuote"></blockquote>
           </div>
         </div>
+
+        <div class="spread dvd-case" id="dvdCase" title="Tap to close details">
+          <img class="dvd-interior" id="dvdInterior" alt="" hidden />
+          <div class="dvd-notes">
+            <div class="dvd-sticky">
+              <span class="page-label" id="dvdMedia"></span>
+              <h2 class="dvd-title" id="dvdTitle"></h2>
+              <p class="dvd-description" id="dvdDescription"></p>
+            </div>
+            <div class="dvd-mementos">
+              <figure class="dvd-photo">
+                <img id="dvdPhoto" alt="" />
+                <figcaption id="dvdPhotoCaption"></figcaption>
+              </figure>
+              <div class="dvd-takeaway">
+                <span class="page-label">Takeaway</span>
+                <p id="dvdQuote"></p>
+              </div>
+            </div>
+            <div class="dvd-links">
+              <a id="dvdArtworkSource" target="_blank" rel="noopener noreferrer" hidden>Artwork source</a>
+              <a id="dvdPackagingSource" target="_blank" rel="noopener noreferrer" hidden>Physical edition cover gallery</a>
+            </div>
+          </div>
+          <div class="dvd-tray">
+            <div class="dvd-disc">
+              <img id="dvdDisc" class="generic-disc" src="./data/covers/generic-dvd.png" alt="Illustration of a generic DVD disc" />
+            </div>
+          </div>
+        </div>
       </section>
     </main>
 
     <section class="dock-zone" id="dockZone" title="Tap to restore shelf">
+      <div class="shelf-tooltip" id="shelfTooltip" aria-hidden="true"></div>
       <div class="shelf-scroll" id="shelfScroll"></div>
       <div class="plank"></div>
       <div class="hint">Scroll to move shelves</div>
     </section>
   </div>
 
-  <script type="module" src="./dist/app.js"></script>
+  <script type="module" src="./src/app.ts"></script>
 </body>
 </html>
